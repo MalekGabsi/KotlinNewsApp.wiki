@@ -56,9 +56,7 @@ MVVM
 
 Room Database
 
-Ktor / Retrofit (selon ton code)
-
-Coil (chargement d’images)
+Ktor
 
 ## 🎯 Objectif de l’application
 
