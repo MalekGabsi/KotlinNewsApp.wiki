@@ -6,7 +6,7 @@ L’application News App permet aux utilisateurs de consulter les dernières act
 Elle utilise Jetpack Compose, MVVM, et une base de données Room pour gérer les favoris.
 
 ## 📱 Fonctionnalités principales
-🔹 1. Page d’accueil (Home)
+### 🔹 1. Page d’accueil (Home)
 
 Affiche les articles récents.
 
@@ -18,7 +18,7 @@ Barre de recherche (non connectée à une API pour le moment).
 
 Filtres par catégories (All, Sports, Politics, Business…).
 
-🔹 2. Page des favoris (Bookmark)
+### 🔹 2. Page des favoris (Bookmark)
 
 Liste les articles sauvegardés par l'utilisateur.
 
@@ -28,7 +28,7 @@ Chaque article favori est affiché avec une image, un titre, et sa catégorie.
 
 Appuyer sur un article ouvre sa page détaillée.
 
-🔹 3. Navigation
+### 🔹 3. Navigation
 
 L’application utilise une barre de navigation inférieure :
 
@@ -36,7 +36,7 @@ L’application utilise une barre de navigation inférieure :
 
 ❤️ Favorites
 
-🔹 4. Données et Architecture
+### 🔹 4. Données et Architecture
 
 API / Repository : récupère la liste des articles.
 
