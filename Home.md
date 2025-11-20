@@ -1,11 +1,11 @@
-📰 News App — Documentation Courte
-📌 Description
+# 📰 News App — Documentation Courte
+## 📌 Description
 
 L’application News App permet aux utilisateurs de consulter les dernières actualités, voir les articles tendances, rechercher des informations, et sauvegarder des articles en favoris pour les lire plus tard.
 
 Elle utilise Jetpack Compose, MVVM, et une base de données Room pour gérer les favoris.
 
-📱 Fonctionnalités principales
+## 📱 Fonctionnalités principales
 🔹 1. Page d’accueil (Home)
 
 Affiche les articles récents.
@@ -60,6 +60,6 @@ Ktor / Retrofit (selon ton code)
 
 Coil (chargement d’images)
 
-🎯 Objectif de l’application
+## 🎯 Objectif de l’application
 
 Offrir une interface moderne et simple pour consulter l’actualité et sauvegarder des articles pour les lire ultérieurement.
